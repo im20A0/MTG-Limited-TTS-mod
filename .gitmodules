@@ -1,0 +1,3 @@
+[submodule "boosterdata"]
+	path = boosterdata
+	url = https://github.com/taw/magic-sealed-data.git
